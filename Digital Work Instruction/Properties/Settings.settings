@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Digital_Work_Instruction.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="RutaIni" Type="System.String" Scope="User">
+      <Value Profile="(Default)">J:\Tl9000\4.0 Work Instructions\Z. Digital Work Instruction\WI Drop Cable</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
